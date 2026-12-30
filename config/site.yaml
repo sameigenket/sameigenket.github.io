@@ -31,10 +31,10 @@
 # -----------------------------------------------------------------------------
 site:
   title: Simple and Less
-  description: 一个基于 Astro 的个人引导页
-  author: Feevel
-  slogan: 夜长梦少
-  address: 中国
+  description: Personal Astro Page
+  author: Sam Eke
+  slogan: Per aspera ad astra
+  address:
   splitRatio: 50
   avatar: "@assets/images/avatar.png"
   banner: "@assets/images/banner.png"
@@ -144,7 +144,7 @@ about:
   description: 能遇见你真是太好了 ( • ̀ω•́ )✧
   bento:
     - id: intro
-      title: 关于我
+      title: About
       content: |
         一位业余开发者。
 

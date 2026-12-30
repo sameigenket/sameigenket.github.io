@@ -34,20 +34,22 @@ const announcements = siteConfig.announcements;
 ---
 
 <!doctype html>
-<html lang="zh-CN">
-    <head>
-        <BaseHead title={title} description={description} ogImage={ogImage}>
-            <slot name="head" />
-        </BaseHead>
-    </head>
-    <body>
-        <!-- 全局公告 -->
-        {announcements.length > 0 && <Announcement announcements={announcements} client:idle />}
+<html lang="en-US">
+  <head>
+    <BaseHead title={title} description={description} ogImage={ogImage}>
+      <slot name="head" />
+    </BaseHead>
+  </head>
+  <body>
+    <!-- 全局公告 -->
+    {announcements.length > 0 && (
+      <Announcement announcements={announcements} client:idle />
+    )}
 
-        <!-- 暗黑模式切换按钮 -->
-        <ThemeToggle />
+    <!-- 暗黑模式切换按钮 -->
+    <ThemeToggle />
 
-        <slot />
-        <BaseFooter />
-    </body>
+    <slot />
+    <BaseFooter />
+  </body>
 </html>
