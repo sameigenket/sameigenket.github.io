@@ -18,6 +18,9 @@ import AboutProfile from "@components/about/AboutProfile.astro";
 import BentoGrid from "@components/about/BentoGrid.astro";
 import { getSiteConfig } from "@utils/config";
 import type { BentoItemData } from "@appTypes/site";
+import intro from "../components/about/about.md"
+import Skills from "../components/about/skills.md";
+import Projects from "../components/about/projects.md";
 
 import "@components/about/about.css";
 
@@ -25,18 +28,22 @@ const { site: siteConfig, about: aboutConfig } = await getSiteConfig();
 const bentoData = aboutConfig.bento as BentoItemData[];
 
 const profile = {
-    name: siteConfig.author,
-    avatar: siteConfig.avatar,
-    description: aboutConfig.description,
+  name: siteConfig.author,
+  avatar: siteConfig.avatar,
+  description: aboutConfig.description,
 };
 ---
 
 <BaseLayout title={`关于 - ${profile.name}`} description={profile.description}>
-    <main class="about-container">
-        <!-- 个人简介区 -->
-        <AboutProfile profile={profile} />
+  <main class="about-container">
+    <!-- 个人简介区 -->
+    <AboutProfile profile={profile} />
 
-        <!-- Bento 展示区 -->
-        <BentoGrid bento={bentoData} />
-    </main>
+    <!-- Bento 展示区 -->
+    <div class="about">
+        <intro />
+      <Skills />
+      <Projects />
+    </div>
+  </main>
 </BaseLayout>

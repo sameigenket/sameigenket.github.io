@@ -1,6 +1,6 @@
 /**
  * About Page Styles - Design System Implementation
- * 
+ *
  * 核心设计原则：
  * 1. Bento (便当盒) 布局：模块化信息展示
  * 2. Glassmorphism (毛玻璃)：backdrop-filter 质感
@@ -59,6 +59,12 @@
     line-height: 1.6;
     margin: 0;
     white-space: pre-wrap; /* 关键：保留换行并允许自动折行 */
+}
+
+.about {
+    height: flex;
+    display: grid;
+    align-items: center;
 }
 
 /* 3. Bento 网格系统 (The Bento Grid) */
@@ -209,7 +215,7 @@
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
 }
 
-/* 
+/*
  * 活跃/点击状态：轻微缩放效果
  * 模拟物理按压的质感反馈
  */

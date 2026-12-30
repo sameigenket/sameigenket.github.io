@@ -33,11 +33,11 @@ site:
   title: Simple and Less
   description: Personal Astro Page
   author: Sam Eke
-  slogan: Per aspera ad astra
+  slogan: Ad astra per aspera
   address:
   splitRatio: 50
   avatar: "@assets/images/avatar.png"
-  banner: "@assets/images/banner.png"
+  banner: "@assets/images/gerson-repreza-88_Wt6-3PA8-unsplash.jpg"
   ogImage: "/images/og-image_squoosh.jpg"
   brandIcon: "/images/favicon.ico"
   appleTouchIcon: "/images/apple-touch-icon.png"
@@ -141,14 +141,11 @@ navigation:
 #     links: (type: links) 社交链接列表 (包含 name, url, icon)
 # -----------------------------------------------------------------------------
 about:
-  description: 能遇见你真是太好了 ( • ̀ω•́ )✧
+  description: Engineering Student
   bento:
     - id: intro
       title: About
-      content: |
-        一位业余开发者。
-
-        喜欢极简设计，正在创造简约且富有温度的 Web 体验。目前在探索 Astro 生态以及 AI 驱动的开发模式。
+      content: Hello
       size: medium
       type: text
     - id: tech
